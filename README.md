@@ -49,8 +49,4 @@
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
 ---
-<div align="center">
 
-![Git Animation](Gif_readme.gif)
-
-</div>
